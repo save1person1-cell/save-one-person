@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 const PAGE_URL = 'https://saveoneperson.org/es/william'
-const WILLIAM_IMAGE = 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
+const WILLIAM_IMAGE = 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
 const MATCH_EMAIL = 'kidneylivingdonor@kumc.edu'
 
 export const metadata: Metadata = {

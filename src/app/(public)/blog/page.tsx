@@ -78,7 +78,7 @@ export default async function BlogPage() {
                 <div key={post.id} className="story-card">
                   <div className="story-card-img">
                     <Image
-                      src={post.featured_image_url || 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
+                      src={post.featured_image_url || 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
                       alt={post.title}
                       width={400}
                       height={200}

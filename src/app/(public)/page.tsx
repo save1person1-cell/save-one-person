@@ -340,7 +340,7 @@ export default async function HomePage() {
       {/* ── IMPACT ── */}
       <section id="impact" className="impact section-dark" style={{ position: 'relative' }}>
         <Image
-          src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/impact-horizon-KLV9X_e1.jpg"
+          src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/impact-horizon-KLV9X_e1.jpg"
           alt="A figure looking out toward a sunset horizon"
           fill
           style={{ objectFit: 'cover', zIndex: -2 }}
@@ -459,7 +459,7 @@ export default async function HomePage() {
               <div className="founder-img-wrap">
                 <div className="founder-img">
                   <Image
-                    src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/ceo-BmSwDvux.jpeg"
+                    src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/ceo-BmSwDvux.jpeg"
                     alt="Lauren Finkelstein, Founder of Save One Person"
                     width={600}
                     height={583}
@@ -529,7 +529,7 @@ export default async function HomePage() {
       {/* ── SHARE YOUR STORY ── */}
       <section className="share-story section-dark" style={{ position: 'relative', paddingTop: 88, paddingBottom: 88 }}>
         <Image
-          src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/family-celebration-BH46mSCz.jpg"
+          src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/family-celebration-BH46mSCz.jpg"
           alt=""
           fill
           aria-hidden="true"
@@ -575,7 +575,7 @@ export default async function HomePage() {
               <article style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', height: '100%', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ position: 'relative', aspectRatio: '4/5', background: 'linear-gradient(160deg, #eef2f6 0%, #e6ebf0 100%)' }}>
                   <Image
-                    src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/03/Simon-Jacobson.jpg"
+                    src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/wp/2025/03/Simon-Jacobson.jpg"
                     alt="Rabbi Simon Jacobson, Advisor & Mentor"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -607,7 +607,7 @@ export default async function HomePage() {
               <article style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', height: '100%', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ position: 'relative', aspectRatio: '4/5', background: 'linear-gradient(160deg, #eef2f6 0%, #e6ebf0 100%)' }}>
                   <Image
-                    src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/03/Loren-Lahav.png"
+                    src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/wp/2025/03/Loren-Lahav.png"
                     alt="Loren Lahav, Global Outreach Strategist"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -636,7 +636,7 @@ export default async function HomePage() {
               <article style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', height: '100%', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ position: 'relative', aspectRatio: '4/5', background: 'linear-gradient(160deg, #eef2f6 0%, #e6ebf0 100%)' }}>
                   <Image
-                    src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/team/cto-abhishek.jpg"
+                    src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/team/cto-abhishek.jpg"
                     alt="Abhishek Donekal, Chief Technology Officer"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -677,7 +677,7 @@ export default async function HomePage() {
 
       {/* ── CTA ── */}
       <section className="cta section-dark" style={{ position: 'relative' }}>
-        <Image src="https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/family-celebration-BH46mSCz.jpg" alt="A multigenerational family embracing at golden hour" fill style={{ objectFit: 'cover', zIndex: -2 }} />
+        <Image src="https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/family-celebration-BH46mSCz.jpg" alt="A multigenerational family embracing at golden hour" fill style={{ objectFit: 'cover', zIndex: -2 }} />
         <div className="cta-overlay" />
         <div className="container-5xl" style={{ textAlign: 'center' }}>
           <RevealOnScroll>

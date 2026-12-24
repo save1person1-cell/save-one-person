@@ -51,7 +51,7 @@ export default async function SuccessStoriesPage() {
                 <div key={story.id} className="story-card">
                   <div className="story-card-img">
                     <Image
-                      src={storyPhoto(story.slug, story.image_url) || 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
+                      src={storyPhoto(story.slug, story.image_url) || 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
                       alt={/^unnamed/i.test(story.patient_name || '') ? story.title : story.patient_name}
                       width={400}
                       height={240}

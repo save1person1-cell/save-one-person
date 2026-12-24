@@ -4,7 +4,7 @@ import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
 
 const PAGE_URL = 'https://saveoneperson.org/help-william'
 const STORY_PATH = '/urgent-requests/help-william-find-a-living-kidney-donor'
-const WILLIAM_IMAGE = 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
+const WILLIAM_IMAGE = 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
 
 export const metadata: Metadata = {
   title: 'Could You Be William’s Living Kidney Donor?',

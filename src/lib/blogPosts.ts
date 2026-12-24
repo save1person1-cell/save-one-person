@@ -202,7 +202,7 @@ Printed organs and pig kidneys are the future. A living kidney donor is the mira
     excerpt:
       'Lauren Finkelstein spent years making TV promos. Then she asked what would happen if a station used that same airtime to save one person. Here is how the idea grew, and what it has done.',
     featured_image_url:
-      'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/laurenoyw-633x342.jpg',
+      'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/laurenoyw-633x342.jpg',
     image_alt: 'Lauren Finkelstein, founder of Save One Person, smiling',
     author: 'Save One Person',
     category: 'Our Story',
@@ -287,7 +287,7 @@ This article is for general information and is not medical advice. To learn whet
     excerpt:
       'A woman in Oklahoma. A woman in the Bronx. A mother of five in London. None of them knew the person they saved until a Save One Alert reached them. Here are their stories.',
     featured_image_url:
-      'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/handtouchinghand.jpg',
+      'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/handtouchinghand.jpg',
     image_alt: 'Two hands reaching toward each other: a living donor and the stranger they saved',
     author: 'Save One Person',
     category: 'Success Stories',
@@ -733,7 +733,7 @@ This article is for general information and is not medical advice. Always talk w
       'William, almost 3, has end-stage kidney disease and does 10 hours of dialysis every night. Learn who could be his living kidney donor and how sharing helps.',
     excerpt:
       'William loves Bluey, bubbles and trips to the park. He also does 10 hours of dialysis every night. His family says a living donor may be his best chance.',
-    featured_image_url: 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg',
+    featured_image_url: 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg',
     image_alt: 'William Fritts, age 3, who needs a living kidney donor',
     author: 'Save One Person',
     category: 'Urgent Request',

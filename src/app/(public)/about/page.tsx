@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/about' },
 }
 
-const STORAGE = 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets'
+const STORAGE = 'https://qwebiesvtqisujgdgqqs.supabase.co/storage/v1/object/public/site-assets'
 
 type Person = {
   name: string
