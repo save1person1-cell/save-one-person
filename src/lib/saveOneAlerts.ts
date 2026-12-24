@@ -88,3 +88,20 @@ export const SAVE_ONE_ALERTS: SaveOneAlert[] = [
 export function alertFor(slug: string) {
   return SAVE_ONE_ALERTS.find((a) => a.slug === slug)
 }
+
+// Extra videos shown under the main alert on one person's own page only
+// (not on the homepage or /save-one-alerts).
+export const EXTRA_VIDEOS: SaveOneAlert[] = [
+  {
+    slug: 'zhong-lin-lu-n43371',
+    name: 'Professor Zhong-Lin Lu',
+    headline: 'A Christmas wish: a living kidney donor for Professor Zhong-Lin Lu',
+    date: 'December 24, 2026',
+    video: '/social/2026-12-24/lu-christmas-reel.mp4',
+    poster: '/social/2026-12-24/lu-christmas-cover.jpg',
+    helpUrl: 'https://nkr.org/EFB886',
+    helpLabel: 'Get screened: nkr.org/EFB886',
+  },
+]
+
+export const extraVideosFor = (slug: string) => EXTRA_VIDEOS.filter((v) => v.slug === slug)

@@ -1,7 +1,7 @@
 import { seoTitle } from '@/lib/seoTitle'
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { alertFor } from '@/lib/saveOneAlerts'
+import { alertFor, extraVideosFor } from '@/lib/saveOneAlerts'
 import SaveOneAlertVideo from '@/components/ui/SaveOneAlertVideo'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -107,6 +107,12 @@ export default async function UrgentRequestPage({ params }: Props) {
               </p>
             </div>
           )}
+
+          {extraVideosFor(slug).map((v) => (
+            <div key={v.video} style={{ maxWidth: 380, margin: '0 auto 48px' }}>
+              <SaveOneAlertVideo a={v} showStoryLink={false} />
+            </div>
+          ))}
 
           {req.image_url && (
             <div style={{ borderRadius: 'var(--r-3xl)', overflow: 'hidden', marginBottom: 48, boxShadow: 'var(--shadow-soft)' }}>
