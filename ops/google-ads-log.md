@@ -623,3 +623,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - PAUSED keywords "foods for gut health" (Gut Health) and "healthy dessert recipes" (Healthy Desserts, 4.51%).
 - Added/confirmed exact keywords in the winners: Healthy Desserts, No-Bake Desserts, Sugar-Free Desserts, Heart Healthy Foods (bulk go-all-in-1225.csv, 9 changes, 0 errors; the other rows were already running).
 - Next checkup: report the CTR since 11:15 AM ET Dec 25 on its own as well as month to date.
+
+## 2026-12-25 11:20 AM ET (Lauren in chat: "take the free card off the website and you can put up both ads")
+- NEW ads (bulk soul-recipes-ads-1225.csv, 9/9 OK, all Eligible): Give in Honor or Memory: "Elevate a Loved One's Soul" + "Donate in Honor of Someone" (no card) -> /donate. PAUSED the old ad there that promised a free card. Group has 2 enabled ads.
+- NEW ad group **Free Healthy Recipes** (Health Tips): 2 ads -> /health/raw-vegan-recipes; exact only: [free healthy recipes], [free healthy recipes online], [free easy healthy recipes], [healthy recipes free]. Told Lauren: turn it off at month end if CTR is under 5%.
+- WEBSITE: free honor card removed everywhere (/honor-card redirects to /donate; donate form now says "honor or memory"). NEVER mention a free card in ads.
