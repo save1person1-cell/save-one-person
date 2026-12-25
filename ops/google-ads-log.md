@@ -558,3 +558,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Second ads for Daily Water etc. must be shown to Lauren before going in.
 - **~10:58 PM ET: NEW 2nd RSA in Daily Water** (daily-water-ad-1223.csv, 1 change, 0 errors), Lauren's idea, OK'd in chat. H: How Much Water Should I Drink? / Half Your Weight in Ounces? / What Experts Really Say / Are You Drinking Enough? / Cups a Day for Women and Men. Goes to /health/how-much-water-should-i-drink-a-day, which now answers the "half your weight" rule (live, checked). Daily Water now meets the 2-ads rule. CHECK in the morning: approved?
 - Still need a 2nd ad (show Lauren first): Reduce Stress, Raw Vegan Recipes, Become a Living Donor, Give in Honor or Memory.
+
+## 2026-12-25 ~5:35 AM ET (Lauren in chat: "let's get it up to 5%... give me 5 great tags")
+- Dec 1-25: 2,938 impr / 107 clicks / 3.64% (account view 3.66%).
+- ADDED 5 exact keywords (bulk xmas-keywords-1225b.csv, preview 5/5 OK): [what to eat to keep your heart healthy] Heart Healthy Foods; [foods to heal your gut] Gut Health; [easy healthy no bake desserts] No-Bake Desserts; [find a living donor] Find a Living Donor; [charity gift in someones name] Give in Honor or Memory.
+- BLOCKED in preview (policy): "how to find an organ donor" - not added.
+- Lauren's other ideas (foods are medicine, foods for inflammation, foods for eczema, best smoothie) not added: Reduce Inflammation was 117 impr / 0 clicks, smoothies 2.87%, no eczema page.
+- Google has NOT answered the Dec 21 / Dec 23 emails about blocked donor keywords.
+- Emails sent at Lauren's request: Neil Fox (3 small fixes + OK to publish), Teonnie Johnson (kind no).
