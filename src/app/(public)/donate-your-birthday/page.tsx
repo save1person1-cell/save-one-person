@@ -60,7 +60,7 @@ export default function DonateYourBirthday() {
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
             <Link href="/donate" className="btn btn-emerald">Make the first birthday gift</Link>
             <p style={{ marginTop: 12, fontSize: 14, color: 'var(--muted)' }}>
-              Not your birthday? <Link href="/honor-card" style={{ color: 'var(--emerald)', fontWeight: 700 }}>Give in someone&rsquo;s honor</Link>.
+              Not your birthday? <Link href="/donate" style={{ color: 'var(--emerald)', fontWeight: 700 }}>Give in someone&rsquo;s honor</Link>.
             </p>
           </div>
         </div>

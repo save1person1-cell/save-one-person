@@ -181,7 +181,7 @@ export default async function ShopPage() {
             <div key={g.name}>
             {i === Math.max(0, arr.findIndex((x) => x.name !== 'Give')) && (
               <div style={{ margin: '0 0 56px' }}>
-          {/* Monthly giving + honor cards */}
+          {/* Monthly giving + giving in honor */}
             <section aria-labelledby="more-give-h" style={{ maxWidth: 980, margin: '0 auto 48px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
               <div style={{ padding: 28, borderRadius: 20, background: '#eef7f3', border: '1.5px solid #cfe7dc' }}>
                 <div style={{ color: 'var(--emerald)', fontWeight: 700, fontSize: 13, letterSpacing: 1 }}>BECOME A MIRACLE MAKER</div>
@@ -201,9 +201,9 @@ export default async function ShopPage() {
                 <div style={{ color: '#a87a00', fontWeight: 700, fontSize: 13, letterSpacing: 1 }}>THE PERFECT HOLIDAY GIFT</div>
                 <h2 style={{ fontSize: 24, fontWeight: 800, margin: '6px 0 8px', color: 'var(--navy)' }}>Give in someone&rsquo;s honor</h2>
                 <p style={{ margin: '0 0 16px', fontSize: 15, lineHeight: 1.6, color: 'var(--muted)' }}>
-                  Donate in the name of someone you love, then make a free card to print or send telling them about your life-saving gift.
+                  Donate in the name of someone you love, or in loving memory of someone who has passed.
                 </p>
-                <Link href="/honor-card" className="btn btn-emerald">Give in their honor &rarr;</Link>
+                <Link href="/donate" className="btn btn-emerald">Give in their honor &rarr;</Link>
               </div>
               <div style={{ padding: 28, borderRadius: 20, background: '#f1f5fb', border: '1.5px solid #d6e0ee' }}>
                 <div style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13, letterSpacing: 1 }}>DONATE YOUR BIRTHDAY</div>

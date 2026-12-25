@@ -95,19 +95,18 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
 
       {/* In honor of (optional) */}
       <label style={{ display: 'block', marginBottom: 24 }}>
-        <span style={{ display: 'block', fontSize: 12, fontWeight: 600, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: 6 }}>Give in someone&apos;s honor (optional)</span>
+        <span style={{ display: 'block', fontSize: 12, fontWeight: 600, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: 6 }}>Give in someone&apos;s honor or memory (optional)</span>
         <input
           type="text"
           value={honoree}
           maxLength={120}
           onChange={(e) => setHonoree(e.target.value)}
           placeholder="e.g. Grandma Rose, for Thanksgiving"
-          aria-label="Name of the person you are giving in honor of"
+          aria-label="Name of the person you are giving in honor or memory of"
           style={{ width: '100%', padding: '14px 16px', border: '1.5px solid var(--border)', borderRadius: 12, fontSize: 16, fontFamily: 'inherit', background: 'var(--white)', color: 'var(--navy)' }}
         />
         <span style={{ display: 'block', fontSize: 12, color: 'var(--muted)', marginTop: 6 }}>
-          A meaningful holiday gift.
-          {' '}<a href="/honor-card" style={{ color: 'var(--emerald)', fontWeight: 700 }}>Make a free card to send them</a>.
+          Honor someone you love, or give in loving memory of someone who has passed.
         </span>
       </label>
 

@@ -24,7 +24,6 @@ export default function MiracleMakerThanks() {
         </p>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 28 }}>
           <Link href="/urgent-requests" className="btn btn-emerald">Meet the people we&rsquo;re helping</Link>
-          <Link href="/honor-card" className="btn btn-outline">Make an honor card</Link>
         </div>
       </div>
     </div>
