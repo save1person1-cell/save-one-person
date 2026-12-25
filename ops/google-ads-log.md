@@ -616,3 +616,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail: no new Google Ads / Ad Grants mail since the Dec 22 policy email (already logged). No request from Google.
 - Account is ACTIVE (reactivated Dec 21); this morning's checkup already covered it. No changes made; browser not opened.
 - Dec 25, 7:01 AM ET (Lauren's idea "elevate a loved, departed soul"): ADDED 5 phrase keywords to Give in Honor or Memory (bulk elevate-soul-1225.csv, 5/5 OK): "elevate a soul", "elevate the soul of a loved one", "how to elevate the soul of a departed loved one", "charity in memory of a loved one", "donate in memory of someone who passed away". Proposed 2nd ad "Elevate a Loved One's Soul" shown to Lauren, waiting for her OK.
+
+## 2026-12-25 11:15 AM ET (Lauren in chat: "yes go all in what's working so we can get 5 percent")
+- Dec 1-25 before changes: 2,985 impr / 110 clicks / 3.69%.
+- PAUSED ad groups **Daily Water** (683 / 18 / 2.64%) and **Live Longer Naturally** (56 / 0). This replaces the Dec 23 "give these a week". Do NOT turn back on in December without Lauren.
+- PAUSED keywords "foods for gut health" (Gut Health) and "healthy dessert recipes" (Healthy Desserts, 4.51%).
+- Added/confirmed exact keywords in the winners: Healthy Desserts, No-Bake Desserts, Sugar-Free Desserts, Heart Healthy Foods (bulk go-all-in-1225.csv, 9 changes, 0 errors; the other rows were already running).
+- Next checkup: report the CTR since 11:15 AM ET Dec 25 on its own as well as month to date.
