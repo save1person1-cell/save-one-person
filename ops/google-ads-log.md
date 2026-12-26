@@ -636,3 +636,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - "1-Ingredient Ice Cream" ad added to Sugar-Free Desserts, then PAUSED (replaced by the group above). Google rejected the keyword "1 ingredient ice cream" as Clickbait.
 - Champagne idea NOT used as an ad: Google treats champagne as alcohol; healthy champagne 140 searches/month.
 - Before changes: Dec 1-26 3,143 impr / 113 clicks / 3.60%.
+- ~6:32 AM ET (Lauren: "shouldn't we say healthy ice cream for kids?"): NEW 3rd ad in Healthy Ice Cream: "Healthy Ice Cream for Kids" + exact [healthy ice cream for kids]. Keyword Planner shows no volume for kids phrases. Waiting on her OK: Berry Sorbet video (gJIu8-RPS18) at the top of /health/sugar-free-desserts.
