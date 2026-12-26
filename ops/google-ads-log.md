@@ -628,3 +628,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - NEW ads (bulk soul-recipes-ads-1225.csv, 9/9 OK, all Eligible): Give in Honor or Memory: "Elevate a Loved One's Soul" + "Donate in Honor of Someone" (no card) -> /donate. PAUSED the old ad there that promised a free card. Group has 2 enabled ads.
 - NEW ad group **Free Healthy Recipes** (Health Tips): 2 ads -> /health/raw-vegan-recipes; exact only: [free healthy recipes], [free healthy recipes online], [free easy healthy recipes], [healthy recipes free]. Told Lauren: turn it off at month end if CTR is under 5%.
 - WEBSITE: free honor card removed everywhere (/honor-card redirects to /donate; donate form now says "honor or memory"). NEVER mention a free card in ads.
+
+## 2026-12-26 ~5:50-6:00 AM ET (Lauren in chat: "fix it", "give 2 more ads")
+- PAUSED ad group **Reduce Stress** (58 impr / 1 click).
+- NEW ad (Heart Healthy Foods): "7 Foods for a Healthy Heart" + exact [heart healthy foods to eat every day]. Eligible.
+- NEW ad group **Healthy Ice Cream** (Health Tips): 2 ads ("Healthy Ice Cream", "Healthy Ice Cream Recipe") -> /health/sugar-free-desserts; exact only: [healthy ice cream], [healthy ice cream recipe], [sugar free ice cream recipe]. Eligible. Watch [healthy ice cream]: broad, may be shoppers.
+- "1-Ingredient Ice Cream" ad added to Sugar-Free Desserts, then PAUSED (replaced by the group above). Google rejected the keyword "1 ingredient ice cream" as Clickbait.
+- Champagne idea NOT used as an ad: Google treats champagne as alcohol; healthy champagne 140 searches/month.
+- Before changes: Dec 1-26 3,143 impr / 113 clicks / 3.60%.
