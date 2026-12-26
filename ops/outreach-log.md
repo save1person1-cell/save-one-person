@@ -772,3 +772,4 @@ Replies since last run: Emulate (PRCommunications@emulatebio.com) BOUNCED Dec 22
 Skipped, already contacted (Gmail Sent): KCTV5 (newsdesk@kctv5.com, Nov 12), WECT (newsroom@wect.com, Nov 8).
 Checked, no usable email: KOLD Tucson (public file only), KEVN/KOTA Rapid City (hidden), KAKE Wichita (hidden), KOSU + WFYI (forms only), Keys Weekly (phone only).
 Replies since last run: Dade County FCU (marketing@dcfcu.org, Dec 23): sponsorship request "under review" (suggested a short thank-you for Lauren's OK). Chris Klug Foundation: holiday auto-reply. PodcastDX: Lauren already answered herself (sent photo). premierguidemiami.com BLOCKED (another task's letter).
+- 2026-12-26 6:33 PM: Lauren (voice) "send out the 10 letters to TV and radio stations". All 10 Dec 24 unit letters SENT (WOWT, KWQC, KTTC, Dakota News Now, KMVT, Boise State Public Radio, KGOU, Red River Radio, WALB, WRDW).
