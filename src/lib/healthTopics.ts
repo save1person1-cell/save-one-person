@@ -257,7 +257,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Easy desserts with no added sugar, sweetened only with fruit and dates. Berry sorbet, banana "ice cream", fruit pie and more from the Ann Wigmore Institute kitchen.',
     intro:
       'You can have dessert without white sugar. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes treats sweetened only by fruit and dates. Here are simple ones to try at home.',
-    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    videos: ['gJIu8-RPS18', 'unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
     tips: [
       { title: 'Berry sorbet', text: 'Blend 2 cups frozen berries until smooth. Eat it right away or freeze it for a firmer sorbet.' },
       { title: 'Banana "ice cream"', text: 'Blend frozen bananas until creamy. No sugar, no cream. Add cinnamon or berries if you like.' },

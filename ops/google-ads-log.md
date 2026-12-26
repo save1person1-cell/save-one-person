@@ -637,3 +637,5 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Champagne idea NOT used as an ad: Google treats champagne as alcohol; healthy champagne 140 searches/month.
 - Before changes: Dec 1-26 3,143 impr / 113 clicks / 3.60%.
 - ~6:32 AM ET (Lauren: "shouldn't we say healthy ice cream for kids?"): NEW 3rd ad in Healthy Ice Cream: "Healthy Ice Cream for Kids" + exact [healthy ice cream for kids]. Keyword Planner shows no volume for kids phrases. Waiting on her OK: Berry Sorbet video (gJIu8-RPS18) at the top of /health/sugar-free-desserts.
+
+- 2026-12-26 6:45 PM: Lauren OK ("spot 2 ok"): Berry Sorbet video (gJIu8-RPS18) now first on /health/sugar-free-desserts.
