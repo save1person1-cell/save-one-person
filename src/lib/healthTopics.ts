@@ -311,6 +311,28 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Start your day by helping someone. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
   },
+  {
+    slug: 'easy-gluten-free-meals',
+    label: 'Gluten-Free',
+    title: 'Easy Gluten-Free Meals: Naturally Gluten-Free Foods You May Not Know About',
+    seoTitle: 'Easy Gluten-Free Meals: Naturally Gluten-Free Foods You May Not Know About',
+    description:
+      'Easy gluten-free meals made from foods that are naturally gluten-free: buckwheat, quinoa, millet, sprouts, seeds, fruit and vegetables. Simple recipes and short videos.',
+    intro:
+      'You do not need special packaged products to eat gluten-free. Many whole foods are naturally gluten-free, and some of them may surprise you. Buckwheat, for example, is not wheat at all. Here are naturally gluten-free foods and easy meals you can make at home, with recipes from the Ann Wigmore Institute kitchen (annwigmore.org).',
+    videos: ['buckwheat-cereal', 'tVcxVnwFh2M', 'NCn-DD6Ui98', 'gJIu8-RPS18'],
+    tips: [
+      { title: 'Buckwheat is not wheat', text: 'Despite the name, buckwheat is a seed, not a grain, and it has no gluten. It gives you fiber, protein and magnesium.' },
+      { title: 'Easy meal: buckwheat cereal', text: 'Blend 1 cup sprouted buckwheat with 1/4 cup water and 1 cup berries. A gluten-free breakfast with no added sugar.' },
+      { title: 'More grains with no gluten', text: 'Quinoa, millet, amaranth, brown rice and wild rice are all naturally gluten-free. Cook a pot once and use it all week.' },
+      { title: 'Easy meal: quinoa salad', text: 'Toss cooked quinoa with cucumber, tomato, parsley, lemon juice and olive oil. Ready in minutes and great for lunch.' },
+      { title: 'Seeds, nuts and sprouts', text: 'Sunflower, pumpkin, flax and chia seeds, nuts and fresh sprouts are naturally gluten-free and full of nutrients.' },
+      { title: 'Easy snack: crunchy crackers', text: 'Make crunchy crackers from flax and sunflower seeds instead of buying chips or wheat crackers.' },
+      { title: 'Easy dessert: berry sorbet', text: 'Blend frozen berries for a creamy, gluten-free and dairy-free treat with nothing else added.' },
+      { title: 'Watch out for oats and labels', text: 'Oats are often mixed with wheat in factories, so buy oats marked gluten-free. If you have celiac disease, check labels and ask your doctor.' },
+    ],
+    helpLine: 'Eating well is a gift to yourself. A kidney is a gift of life. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {
