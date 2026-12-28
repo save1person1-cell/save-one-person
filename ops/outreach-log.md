@@ -789,3 +789,4 @@ Sent earlier today: Sunshine Health, Lavegas.Engram@sunshinehealth.com.
 Drafts from the overnight media/unit task, NOT sent, waiting for Lauren's OK: WPXI, WBRC, KOAA, WKBW, WRTV, AFT, IBEW, Thrivent, Modern Woodmen, UCC.
 Already contacted in Oct-Dec, do NOT re-pitch: VoxCell, REGENHU, BIO INX, Fluicell, BICO (bounced), Cellbricks.
 Still short: 4 3D, 2 fundraising (no new public email found).
+- 2026-12-28 11:26 AM ET: Lauren OK in chat. All 10 overnight William Fritts letters SENT: WPXI, WBRC, KOAA, WKBW, AFT, IBEW, Thrivent, Modern Woodmen, UCC; WRTV news@wrtv.com was BLOCKED by their server (needs another address). Reply SENT to Trudie, Everyday Warriors (yes, keep my email).
