@@ -781,3 +781,11 @@ Media pitches, Gmail DRAFTS, NOT sent, waiting for Lauren's OK: WWLP ReportIt@ww
 Still to find: 3 more 3D, 1 more media, 9 more fundraising. Already contacted but not logged before (do NOT re-pitch): Quanta enquiries@quantadt.com, Renalytix media@renalytix.com, Monogram Health, U.S. Renal Care, Travere, Ardelyx, Boehringer (Dec 8-9); FluidForm, CollPlant, Precise Bio, Poietis, Inventia, ROKIT, T&R Biofab, Prellis, PrintBio, Organovo (Oct).
 Podcast: The Divine In Our Time (Brittany Neal) BOOKED Tue Jan 5, 2027, 10 AM ET (Lauren asked for 11 AM if possible).
 UPDATE 2026-12-27 ~8:23 PM ET: all 9 media pitches above SENT (Lauren OK in chat): WWLP, KSNV, KMPH, WXLV, WPDE, KTVL, WFSB, WTNH, WRKF. BOUNCED (address not found): jdill@ginkgobioworks.com, mathias@portal.bio. Still to find: 5 3D, 1 media, 9 fundraising. Brittany Neal CONFIRMED Tue Jan 5, 2027, 11 AM ET, Zoom (camera on, audio only published); she sends the link a few days before.
+
+## 2026-12-28 (Mon, ~10:42 AM ET): finishing the Dec 27 letters
+SENT, fundraising (from this morning's Monday drafts): Biogen grantsandgiving@biogen.com ($25K; auto-reply: closed until Jan 4); MiniMed/Medtronic Diabetes rs.diabetesgrantsanddonations@medtronic.com ($15K); Xeris xerisgrants@xerispharma.com ($10K); Security First SFCares@securityfirstflorida.com ($10K); Community Foundation Tampa Bay info@cftampabay.org ($25K, deadline Jan 8); Community Foundation of Sarasota County info@cfsarasota.org ($25K, Feb 1 review); VyStar sponsorship@vystarcu.org ($10K).
+SENT, 3D ($25K): CTIBIOTECH office@ctibiotech.com (May 2026 press release).
+Sent earlier today: Sunshine Health, Lavegas.Engram@sunshinehealth.com.
+Drafts from the overnight media/unit task, NOT sent, waiting for Lauren's OK: WPXI, WBRC, KOAA, WKBW, WRTV, AFT, IBEW, Thrivent, Modern Woodmen, UCC.
+Already contacted in Oct-Dec, do NOT re-pitch: VoxCell, REGENHU, BIO INX, Fluicell, BICO (bounced), Cellbricks.
+Still short: 4 3D, 2 fundraising (no new public email found).
