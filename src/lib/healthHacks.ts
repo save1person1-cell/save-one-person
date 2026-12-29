@@ -5,6 +5,13 @@ export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@SavePerson1/shorts'
 export const HEALTH_HACKS: { id: string; title: string; src?: string; poster?: string }[] = [
   { id: 'buckwheat-cereal', title: 'I Quit Boxed Cereal: Homemade Buckwheat Cereal', src: '/videos/health-hacks/buckwheat-cereal.mp4', poster: '/videos/health-hacks/buckwheat-cereal.jpg' },
   { id: 'peptide-buzzkill', title: 'The Peptide Buzzkill: 3 Things to Be Aware Of', src: '/videos/health-hacks/peptide-buzzkill.mp4', poster: '/videos/health-hacks/peptide-buzzkill.jpg' },
+  { id: 'MRyaGlAIAp0', title: 'Healthy Apple Pie: No Oven, No White Sugar' },
+  { id: 'cUUztEgjW9A', title: 'Homemade Flax Crackers' },
+  { id: 'nZVwG3a5UGs', title: 'No-Fry Chips' },
+  { id: 'b4TANjU96c4', title: 'Pumpkin Seed Banana Bites' },
+  { id: 'VGdTCg73nSM', title: 'Chia Berry Smoothie' },
+  { id: 'gwVlDCyfTzQ', title: 'Kale and Avocado Salad' },
+  { id: 'eNA__J-uqXk', title: 'Rainbow Salad' },
   { id: 'unlG6UhPHpM', title: 'Staying Alive with Carolyn: Healthy Crunchy Snacks' },
   { id: 'qNfAex-Iwus', title: 'The 90-Second Rule for Stress' },
   { id: 'NCn-DD6Ui98', title: 'Stop Paying $5 for Sprouts: Grow Them at Home' },
