@@ -194,8 +194,10 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Tasty desserts made from real food: fruit, nuts, dates and seeds instead of white sugar and flour. Watch Carolyn Marin of the Ann Wigmore Institute make a healthy apple pie.',
     intro:
       'You do not have to give up dessert to eat well. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes treats like apple pie from fruit, nuts and seeds.',
-    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    videos: ['MRyaGlAIAp0', 'gJIu8-RPS18', 'b4TANjU96c4', 'unlG6UhPHpM'],
     tips: [
+      { title: 'Healthy apple pie: what you need', text: '2 cups soaked almonds, 4 cups chopped green apples for the sauce, more green apples sliced very thin for the filling, cinnamon to taste, and strawberries or blueberries for the top.' },
+      { title: 'Healthy apple pie: how to make it', text: 'Soak the almonds in water overnight in the fridge, then drain. Grind them until they stick together (a juicer that grinds nuts or a food processor) and press into a pie plate. Layer in the sliced apples. Blend the 4 cups of apples with cinnamon, pour over, and top with berries. No oven, no flour, no white sugar. Inspired by the teachings of Dr. Ann Wigmore.' },
       { title: 'Start with fruit', text: 'Apples, berries, bananas and mangoes are naturally sweet.' },
       { title: 'Sweeten with dates', text: 'Blended dates can stand in for white sugar in pies, bars and puddings.' },
       { title: 'Make a nut crust', text: 'Ground nuts and dates pressed into a pan make a pie crust with no white flour.' },
@@ -332,6 +334,75 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       { title: 'Watch out for oats and labels', text: 'Oats are often mixed with wheat in factories, so buy oats marked gluten-free. If you have celiac disease, check labels and ask your doctor.' },
     ],
     helpLine: 'Eating well is a gift to yourself. A kidney is a gift of life. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'healthy-snacks',
+    label: 'Healthy Snacks',
+    title: 'Easy Healthy Snacks to Make at Home',
+    seoTitle: 'Easy Healthy Snacks to Make: Flax Crackers, Seed Bites and More',
+    description:
+      'Easy healthy snacks made from real food: crunchy flax crackers, pumpkin seed bites, crunchy buckwheat and more. Free recipes with amounts and short videos.',
+    intro:
+      'Craving something crunchy? You can skip the chips. Carolyn Marin, director of the Ann Wigmore Institute (annwigmore.org), makes crunchy snacks from vegetables, seeds and fruit. These recipes are inspired by the teachings of Dr. Ann Wigmore.',
+    videos: ['tVcxVnwFh2M', 'cUUztEgjW9A', 'nZVwG3a5UGs', 'b4TANjU96c4', 'unlG6UhPHpM'],
+    tips: [
+      { title: 'Crunchy flax crackers', text: 'Blend 4 zucchini, 1 tomato, 1/3 cup sprouted sunflower seeds, 1 tbsp celery powder and 2 tbsp leek powder. Mix in 1 cup ground flax. Spread thin, score, and dry in a dehydrator at 105\u00b0F for about a day.' },
+      { title: 'Simple flax crackers', text: 'Soak and rinse 1/2 cup flax seeds. Blend with 1/2 cup water, 1 tbsp lime juice, and 1 tsp each leek powder and celery salt. Stir in chopped tomato, green onion and cilantro. Dry at 105\u00b0F for 36 to 48 hours.' },
+      { title: 'Pumpkin seed banana bites', text: 'Ready in minutes. Blend 1 cup pumpkin seeds with 1 to 2 ripe bananas. Roll into small balls and chill.' },
+      { title: 'Crunchy buckwheat', text: 'Blend 1 cup sprouted buckwheat with 1 cup berries and 1/4 cup water. Spread very thin and dry until crisp.' },
+      { title: 'Veggies and a creamy dip', text: 'Blend 1 cup mango with 1/4 cup each cilantro, yellow pepper and tomato. Dip carrots, cucumber and peppers.' },
+      { title: 'Berry sorbet', text: 'Blend 2 cups frozen berries until smooth and eat it right away.' },
+      { title: 'Nuts, seeds and fruit', text: 'No time? A small handful of almonds or pumpkin seeds with an apple is an easy snack to take with you.' },
+    ],
+    helpLine: 'Food is nature\u2019s medicine. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'foods-high-in-fiber',
+    label: 'High Fiber Foods',
+    title: '10 Easy Foods High in Fiber',
+    seoTitle: 'Foods High in Fiber: 10 Easy High Fiber Foods and How Much Each Has',
+    description:
+      'A simple list of 10 foods high in fiber, with the grams in each serving: beans, lentils, chia, flax, raspberries, pears, greens and more. Plus easy ways to eat them.',
+    intro:
+      'Are you getting enough fiber? The Dietary Guidelines for Americans suggest about 22 to 28 grams a day for women and 28 to 34 grams for men, depending on age. Most people get far less. Here are 10 easy foods, with how much fiber each one has.',
+    videos: ['VGdTCg73nSM', 'cUUztEgjW9A', 'buckwheat-cereal', 'eNA__J-uqXk'],
+    tips: [
+      { title: 'Split peas: 16 grams', text: 'In 1 cup, cooked. Make a big pot of soup and eat it all week.' },
+      { title: 'Lentils: about 15 grams', text: 'In 1 cup, cooked. They cook quickly and need no soaking. Add them to salads and soups.' },
+      { title: 'Black beans: 15 grams', text: 'In 1 cup, cooked. Mash them into a dip or spoon them into a lettuce wrap.' },
+      { title: 'Chia seeds: 10 grams', text: 'In 1 ounce (about 2 tablespoons). Soak them in water first, then blend into a smoothie.' },
+      { title: 'Green peas: 9 grams', text: 'In 1 cup, cooked. Frozen peas are ready in minutes.' },
+      { title: 'Raspberries: 8 grams', text: 'In 1 cup. One of the highest-fiber fruits, and delicious frozen.' },
+      { title: 'Pear: 5.5 grams', text: 'In 1 medium pear. Eat the skin, because that is where much of the fiber is.' },
+      { title: 'Turnip greens: 5 grams', text: 'In 1 cup, cooked. Other leafy greens add fiber too.' },
+      { title: 'Broccoli: 5 grams', text: 'In 1 cup, chopped and cooked. Steam it and add lemon.' },
+      { title: 'Ground flax: about 4 grams', text: 'In 2 tablespoons. Stir it into cereal, or make flax crackers.' },
+      { title: 'Go slowly and drink water', text: 'Add a little more fiber every few days, with plenty of fluids, so your stomach can get used to it. If you have kidney disease, ask your care team first, because beans, nuts and seeds can be high in potassium and phosphorus. (Fiber amounts: Mayo Clinic; flax: University of Kentucky.)' },
+    ],
+    helpLine: 'Small habits. Big miracles. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'foods-for-healthy-skin',
+    label: 'Healthy Skin',
+    title: '7 Foods for Healthy Skin',
+    seoTitle: 'Foods for Healthy Skin: 7 Foods Good for Your Skin and Collagen',
+    description:
+      'What to eat for healthy skin: 7 foods good for your skin, what each one does, and which foods help your body make collagen. A free, simple list.',
+    intro:
+      'Your skin is your body\u2019s largest organ, and what you eat helps feed it. Here are 7 foods good for your skin, what each one does, and a simple guide to foods and collagen.',
+    videos: ['VGdTCg73nSM', 'gwVlDCyfTzQ', 'eNA__J-uqXk', 'gJIu8-RPS18'],
+    tips: [
+      { title: 'Berries', text: 'Strawberries and blackberries give you vitamin C, which your body needs to make collagen. Collagen helps keep skin firm.' },
+      { title: 'Citrus fruit', text: 'Oranges and grapefruit are another easy way to get vitamin C. Grapefruit can affect some medicines, so check with your pharmacist.' },
+      { title: 'Red bell peppers', text: 'They have even more vitamin C than oranges. Slice them for a crunchy snack.' },
+      { title: 'Leafy greens and carrots', text: 'Your body turns their beta carotene into vitamin A, which helps your skin renew itself.' },
+      { title: 'Almonds and sunflower seeds', text: 'Both have vitamin E, an antioxidant that helps protect your cells from damage.' },
+      { title: 'Tomatoes', text: 'They have lycopene, an antioxidant that is good for your skin. Add them to salads and sauces.' },
+      { title: 'Flax and chia seeds', text: 'They give you plant omega-3 fats, the healthy kind. Blend them into a smoothie or make flax crackers.' },
+      { title: 'What about collagen rich foods?', text: 'Collagen itself is found only in animal foods, such as bone broth, fish skin and chicken skin. Plants do not contain collagen, but they give you the vitamin C your body uses to make its own. Beans, nuts and seeds add protein, which it also needs.' },
+      { title: 'Do not forget the basics', text: 'Drink water, get your sleep, and wear sunscreen. No food takes the place of sun protection.' },
+    ],
+    helpLine: 'Taking care of yourself is a gift. So is helping someone else. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
   },
 ]
 
