@@ -648,3 +648,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - NEW pages live: healthy-snacks, foods-high-in-fiber, foods-for-healthy-skin. Apple pie recipe (Ann Wigmore, no dates) added to healthy-desserts.
 - Budgets unchanged: $329/day. Before: Dec 1-29 4,941 impr / 201 clicks / 4.07%.
 - Waiting on her OK: pause [naturally gluten free foods] (2.4%) and "foods that are gluten free" (1.4%).
+
+## 2026-12-29 updates, 11:24 AM to ~2:05 PM ET (Lauren in chat)
+- PAUSED keywords [naturally gluten free foods] and "foods that are gluten free" (her OK).
+- 3 more headlines added to each Dec 29 ad: Skin, Fiber, Desserts, Snacks (her OK).
+- PAUSED ad group **High Fiber Foods**: 109 impr / 2 clicks / 1.83% (100-view rule). Page stays up.
+- 2 NEW heart ads (bulk two-heart-ads-1229.csv, preview 2/2 OK) in Heart Healthy Foods: "Foods for a Healthy Heart / What to Eat for Your Heart" and "Foods for a Healthy Heart / Easy Heart Healthy Swaps". Lauren said NO olive oil line in these ads.
+- PAUSED the older "7 Foods for a Healthy Heart" ad (4.33%) to make room: 3 live ads max per group.
+- ~2 PM: 5,272 impr / 217 clicks / 4.12%. Gluten-Free Meals 6.12%.
