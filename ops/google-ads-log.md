@@ -639,3 +639,12 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - ~6:32 AM ET (Lauren: "shouldn't we say healthy ice cream for kids?"): NEW 3rd ad in Healthy Ice Cream: "Healthy Ice Cream for Kids" + exact [healthy ice cream for kids]. Keyword Planner shows no volume for kids phrases. Waiting on her OK: Berry Sorbet video (gJIu8-RPS18) at the top of /health/sugar-free-desserts.
 
 - 2026-12-26 6:45 PM: Lauren OK ("spot 2 ok"): Berry Sorbet video (gJIu8-RPS18) now first on /health/sugar-free-desserts.
+
+## 2026-12-29 7:34 AM ET (Lauren in chat: "let's give it a try")
+- NEW ad groups in Health Tips (bulk skin-fiber-snacks-desserts-1229.csv, 20/20 OK), 1 ad each: **Healthy Snacks** -> /health/healthy-snacks; **Healthy Dessert Recipes** -> /health/healthy-desserts (only "healthy dessert recipes" phrase); **Healthy Skin Foods** -> /health/foods-for-healthy-skin; **High Fiber Foods** -> /health/foods-high-in-fiber. Everything else exact match.
+- Lauren saw and approved 3 headlines + the first description of each ad. The second description was added because Google requires two; she was told. A 2nd ad per group needs her OK on wording first.
+- Old Healthy Desserts ad group stays PAUSED (3.9%). Do not turn it back on.
+- Rule agreed with Lauren: pause any of the four at 100+ views and under 4%. Watch High Fiber Foods closely (1M searches a month).
+- NEW pages live: healthy-snacks, foods-high-in-fiber, foods-for-healthy-skin. Apple pie recipe (Ann Wigmore, no dates) added to healthy-desserts.
+- Budgets unchanged: $329/day. Before: Dec 1-29 4,941 impr / 201 clicks / 4.07%.
+- Waiting on her OK: pause [naturally gluten free foods] (2.4%) and "foods that are gluten free" (1.4%).
