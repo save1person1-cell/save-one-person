@@ -790,3 +790,8 @@ Drafts from the overnight media/unit task, NOT sent, waiting for Lauren's OK: WP
 Already contacted in Oct-Dec, do NOT re-pitch: VoxCell, REGENHU, BIO INX, Fluicell, BICO (bounced), Cellbricks.
 Still short: 4 3D, 2 fundraising (no new public email found).
 - 2026-12-28 11:26 AM ET: Lauren OK in chat. All 10 overnight William Fritts letters SENT: WPXI, WBRC, KOAA, WKBW, AFT, IBEW, Thrivent, Modern Woodmen, UCC; WRTV news@wrtv.com was BLOCKED by their server (needs another address). Reply SENT to Trudie, Everyday Warriors (yes, keep my email).
+
+## 2026-12-30 (Wed, 12:28 PM ET): 10 podcast letters + 10 3D sponsor letters SENT (Lauren OK in chat: "send all of those")
+Podcasts: Into the Supernatural edifiplayingwithfire@gmail.com; Journeys of Hope podcast@blythedale.org; The BraveHearted Woman dawn@dawnscottdamon.com; Grit, Grace, & Inspiration Podcast@gritgraceinspiration.com; Fearless Fabulous You! melanie@melanieyoung.com; Conspiracy of Goodness hellothere@goodness-exchange.com; Real Life Angel Encounters angelencounterspodcast@gmail.com; Major Pain majorpainpodcast@gmail.com; Growing the Gift melissa@transplantfamilies.org; Speak Up For Your Health archelle@archellemd.com.
+3D Innovation Partner ($5,000 / 3 months; Presenting $25K offered too), Dec 29 drafts: J&J MedTech ldiazmac@its.jnj.com; Colibrium sebastian.tacke@ge.com; TRUMPF gabriel.pankow@trumpf.com; Straumann corporate.communication@straumann.com; Solventum news@solventum.com; Exactech media@exac.com; Spineart press@spineart.com; Medacta info@medacta.ch; Mighty Oak info@mightyoakmedical.com; Xilloc info@xilloc.com.
+Kent Bressler (Kent's Kidney Stories): reply SENT, Lauren is away in Puerto Rico and will call him next week, 830-285-2140.
