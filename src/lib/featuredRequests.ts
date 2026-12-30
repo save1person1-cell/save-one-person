@@ -735,8 +735,10 @@ For years, Captain DJ rushed toward danger to protect his neighbors without aski
 
 💚 The hero who can save Captain DJ’s life may be reading this today.
 
-#KidneyForDJ #FirefighterStrong #LivingDonorNeeded #BeTheHero`,
-    image_url: "https://saveoneperson.org/wp-content/uploads/2026/07/HEROCT.jpg" as string | null,
+#KidneyForDJ #FirefighterStrong #LivingDonorNeeded #BeTheHero
+
+Photo: Kensington Fire-Rescue`,
+    image_url: '/images/urgent/dj-pavasaris.jpg' as string | null,
     contact_phone: "860-696-2021",
     social_other: "https://hartfordhospital.org/services/transplant/living-kidney-donation",
     donation_goal: null,
