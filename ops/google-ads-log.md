@@ -656,3 +656,14 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - 2 NEW heart ads (bulk two-heart-ads-1229.csv, preview 2/2 OK) in Heart Healthy Foods: "Foods for a Healthy Heart / What to Eat for Your Heart" and "Foods for a Healthy Heart / Easy Heart Healthy Swaps". Lauren said NO olive oil line in these ads.
 - PAUSED the older "7 Foods for a Healthy Heart" ad (4.33%) to make room: 3 live ads max per group.
 - ~2 PM: 5,272 impr / 217 clicks / 4.12%. Gluten-Free Meals 6.12%.
+
+## 2026-12-31 ~8:30 PM ET, January lineup (scheduled run)
+- December almost final (day ends midnight MT): 6,194 impr / 270 clicks / **4.36%** / $1,904.52 grant credit. UNDER 5%, so **January must finish at 5%+**. Dec 29-31 alone: 1,288 / 70 / 5.43%.
+- PAUSED ad group **Sugar-Free Desserts** (Dec 381 / 19 / 4.99%; Dec 29-31 85 / 2 / 2.35%).
+- PAUSED ad group **No-Bake Desserts** (Dec 272 / 13 / 4.78%; Dec 29-31 49 / 3 / 6.12%). First one to bring back if January needs more clicks.
+- PAUSED keyword "heart healthy foods" (phrase) in Heart Healthy Foods (about 741 impr / 34 clicks / 4.59%; Dec 29-31 6.10%). Exact [heart healthy foods] (5.45%) stays on. Main ad (5.32%) and [foods for a healthy heart] (7.65%) kept.
+- Already paused before this run: Healthy Skin Foods, High Fiber Foods, Healthy Desserts, Daily Water, Gut Health, Healthy Smoothie Recipes, Reduce Inflammation, Reduce Stress, Live Longer Naturally, Foods to Live Longer, Fruit Desserts, Healthy Cereal.
+- ON for January, Health Tips: Heart Healthy Foods (5.20%), Gluten-Free Meals (6.00%), Healthy Dessert Recipes (6.67%, 60 impr), Raw Vegan Recipes, Healthy Snacks, Healthy Ice Cream, Peptides, Free Healthy Recipes (73 / 2 / 2.74%, WATCH: pause at 100 impr if under 5%), Healthy New Year's Party Food (0 impr; take down after the holiday).
+- ON, Become a Living Kidney Donor: Become a Living Donor, Find a Living Donor, Patient Stories. ON, Year-End Giving: Donate to Charity, Kidney Charity Donation, Give in Honor or Memory, Year-End Tax-Deductible Giving (year-end wording is out of date from Jan 1).
+- Watch: 2nd Gluten-Free ad ("Naturally Gluten-Free Foods") 421 / 19 / 4.51%; left on, group is above 5%.
+- Budget $329/day (150 + 100 + 79), unchanged. Nothing deleted.
